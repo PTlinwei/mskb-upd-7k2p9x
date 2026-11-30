@@ -1,1 +1,1 @@
-{"force":true,"zip":"https://ghfast.top/https://raw.githubusercontent.com/PTlinwei/mskb-upd-7k2p9x/refs/heads/main/mskb-plugin.zip","note":"修复关机重启后自启失效 + 定制可选自定义价格","version":"2026.11.25.32","published":"2026-11-27"}
+{"version":"2026.11.25.38","note":"弹窗第 3 步改为「如果还是无法更新」才需要手动双击 修复自启.bat；按钮「一键修复更新服务」不下载任何文件，由本机更新助手重建开机自启并拉起服务，修复文件随插件包自带","force":true,"zip":"https://ghfast.top/https://raw.githubusercontent.com/PTlinwei/mskb-upd-7k2p9x/refs/heads/main/mskb-plugin.zip","published":"2026-11-28"}
