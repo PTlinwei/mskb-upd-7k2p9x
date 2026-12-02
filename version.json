@@ -1,1 +1,1 @@
-{"version":"2026.11.25.44","note":"勾选「仅咨询」插入的规格名由「咨询图」改为 Solo consultas，与墨西哥站其它西语规格名保持一致；旧名仍做兼容，不影响重跑","force":true,"zip":"https://ghfast.top/https://raw.githubusercontent.com/PTlinwei/mskb-upd-7k2p9x/refs/heads/main/mskb-plugin.zip","published":"2026-12-02"}
+{"version":"2026.11.25.45","note":"更新检查提速：四个公网源改为并发竞速（谁先返回用谁，超时 5 秒），复查间隔 5 分钟改为 1 分钟。仓库已更新但没弹窗的，刷新一次采集箱页面即可；仍不弹就点面板上的检查更新按钮","force":true,"zip":"https://ghfast.top/https://raw.githubusercontent.com/PTlinwei/mskb-upd-7k2p9x/refs/heads/main/mskb-plugin.zip","published":"2026-12-02"}
